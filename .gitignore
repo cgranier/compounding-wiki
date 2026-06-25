@@ -1,0 +1,43 @@
+# --- Your private vault content (never commit) ---
+# This repo is the *operating layer* only. Keep your actual notes out of it.
+# (Anchored with a leading slash so they apply only at the repo root, not under examples/.)
+/wiki/sources/
+/wiki/entities/
+/wiki/concepts/
+/wiki/mocs/
+/wiki/log/
+/wiki/audits/
+/wiki/syntheses/
+/wiki/index.md
+/wiki/log.md
+/wiki/actions.md
+/raw/
+/personal/
+/crm/
+/journal/
+/drafts/
+/.claude/secrets/
+/.claude/voice-style.md
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Obsidian ---
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
